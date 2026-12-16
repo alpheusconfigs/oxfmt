@@ -44,7 +44,7 @@ importers:
     devDependencies:
       oxfmt:
         specifier: catalog:dev
-        version: 0.50.0(svelte@5.60.2)
+        version: 0.50.0(svelte@5.61.0)
 
   test:
     dependencies:
@@ -53,14 +53,14 @@ importers:
         version: link:../package
       oxfmt:
         specifier: catalog:dev
-        version: 0.50.0(svelte@5.60.2)
+        version: 0.50.0(svelte@5.61.0)
       vitest:
         specifier: ^5.1.2
         version: 5.1.2(@types/node@26.6.12)(vite@8.4.3(@types/node@26.6.12))
     devDependencies:
       svelte:
-        specifier: ^5.60.2
-        version: 5.60.2
+        specifier: ^5.61.0
+        version: 5.61.0
       vite:
         specifier: ^8.4.3
         version: 8.4.3(@types/node@26.6.12)
@@ -953,8 +953,8 @@ packages:
   std-env@4.3.0:
     resolution: {integrity: sha512-OtU/EgQ1kIm5KwqQpBC6ZEMXrZRui11w8zgfTWp8cdO9B8OaPsbA8bTHO2P+HNo1VlUTGMVBwPhydu6poeXiag==}
 
-  svelte@5.60.2:
-    resolution: {integrity: sha512-AlsscDbX17QNh1MV4ZO/7a8XpjDrWTDX8Wv3QjHzFATvC7NL+z/PRvu0poBAkVZe8dvpvieGBqcJio7aopkh0A==}
+  svelte@5.61.0:
+    resolution: {integrity: sha512-XRrFBqxmxrG3E/XYjxjq0fplc+fjIS//mR6+3jJqybxWoClOMQ+zmByv/j1nY5oLwLfTvZCzBjbMCDLq5wdNUA==}
     engines: {node: '>=18'}
 
   tinybench@6.2.4:
@@ -1604,7 +1604,7 @@ snapshots:
 
   obug@3.0.0: {}
 
-  oxfmt@0.50.0(svelte@5.60.2):
+  oxfmt@0.50.0(svelte@5.61.0):
     dependencies:
       tinypool: 2.1.0
     optionalDependencies:
@@ -1627,7 +1627,7 @@ snapshots:
       '@oxfmt/binding-win32-arm64-msvc': 0.50.0
       '@oxfmt/binding-win32-ia32-msvc': 0.50.0
       '@oxfmt/binding-win32-x64-msvc': 0.50.0
-      svelte: 5.60.2
+      svelte: 5.61.0
 
   picocolors@1.1.1: {}
 
@@ -1702,7 +1702,7 @@ snapshots:
 
   std-env@4.3.0: {}
 
-  svelte@5.60.2:
+  svelte@5.61.0:
     dependencies:
       '@jridgewell/remapping': 2.3.5
       '@jridgewell/sourcemap-codec': 1.6.0
